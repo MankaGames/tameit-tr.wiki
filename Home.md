@@ -1,0 +1,42 @@
+### Restrictions
+
+1. Textbox allows only 3 lines of text. It's a design restriction for Tame It!
+2. 3 lines of text is approximately 80 characters. Longer words can cause troubles
+3. Dialogue phrases can be divided into several phrases, but task/crafting results are not.
+
+
+### How to install your translation to the game
+1. Create directory `tl\<language>` in the game directory and place your files there. Where `<language>` is the language name
+2. The game should start normally and your language will appear in the settings as text button
+3. To replace text button with image, create images for it, using the template and place them to the `gui\buttons\languages` directory
+
+
+### FAQ
+
+```
+    # game/dicts/task.rpy:2
+    old "{e=smiley}{e=fence}{e=exclamation_white}{e=smiling_face}"
+    new "Well, that's it! Looks pretty solid. A kind of protection at\u00A0last."
+```
+**Q**: What is `\u00A0`
+
+**A**: It's a non-breaking space, to make it look like
+```
+Well, that's it! Looks pretty 
+solid. A kind of protection 
+at last.
+```
+in the game, instead of
+```
+Well, that's it! Looks pretty 
+solid. A kind of protection at 
+last.
+```
+**Q**: What is `\n` 
+
+**A**: It's the line-breaking symbol, place it to manually move the rest of the line to the next line
+
+**Q**: What is `%s`
+
+**A**: It's a placeholder for insertion of dynamic data in the string. Like character name or item title.
+Same with `%d`, `%f`, that's for numbers.
