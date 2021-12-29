@@ -44,3 +44,7 @@ last.
 
 **A**: It's a placeholder for insertion of dynamic data in the string. Like character name or item title.
 Same with `%d`, `%f`, that's for numbers.
+
+### Links
+
+Ren'py translation documentation https://www.renpy.org/doc/html/translation.html
