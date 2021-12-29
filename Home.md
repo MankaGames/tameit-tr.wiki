@@ -11,6 +11,10 @@
 3. To replace text button with image, create images for it, using the template and place them to the `gui\buttons\languages` directory
 
 
+### Tools
+
+Place `options2.rpy` into the `game` directory to enable developer mode in the game. You can find text length tester in the developer menu of the game.
+
 ### FAQ
 
 ```
