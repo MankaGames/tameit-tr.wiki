@@ -8,7 +8,7 @@
 ### How to install your translation to the game
 1. Create directory `tl\<language>` in the game directory and place your files there. Where `<language>` is the language name
 2. The game should start normally and your language will appear in the settings as text button
-3. To replace text button with image, create images for it, using the template and place them to the `gui\buttons\languages` directory
+3. To replace text button with image, create images for it, using the template `tools\language_button.psd` and place them to the `game\gui\buttons\languages` directory
 
 
 ### Tools
