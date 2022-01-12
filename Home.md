@@ -3,7 +3,7 @@
 1. Textbox allows only 3 lines of text. It's a design restriction for Tame It!
 2. 3 lines of text is approximately 80 characters. Longer words can cause troubles
 3. Dialogue phrases can be divided into several phrases, but task/crafting results are not.
-
+4. Cat and Octa don't know the human language. Hints for their phrases are simplified intentionally to emphasize that.
 
 ### How to install community translation into the game
 1. Create directory `tl\<language>` in the game directory and place your files there. Where `<language>` is the language name
